@@ -1,0 +1,15 @@
+body{
+    font-family: Arial;
+    padding: 20px;
+}
+
+button{
+    padding: 10px;
+    margin: 5px;
+}
+
+.student{
+    padding: 5px;
+    margin: 5px;
+    background-color: lightblue;
+}
